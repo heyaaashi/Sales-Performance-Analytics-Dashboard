@@ -11,7 +11,7 @@ The company has accumulated significant data on its sales performance, regional 
 - Regional Comparisons: An evaluation of sales and orders across the regions to identify geographic market strengths and expansion opportunities.
 - Operational Efficiency: An assessment of the Average Sales per Order (AOV), to understand customer purchasing behavior and order value trends.
 
-An interactive PowerBI dashboard can be [downloaded here](https://app.powerbi.com/view?r=eyJrIjoiYThhOWIyOTgtOTMxNy00N2ZmLTgyZTktYjQ4NWU1MTczYzI0IiwidCI6IjU2ZTk4MTVhLThjZmQtNGRlNy1iZjI4LWIzZjhkMGE1ZjY0MSIsImMiOjF9).
+View the interactive dashboard [here](https://app.powerbi.com/view?r=eyJrIjoiYThhOWIyOTgtOTMxNy00N2ZmLTgyZTktYjQ4NWU1MTczYzI0IiwidCI6IjU2ZTk4MTVhLThjZmQtNGRlNy1iZjI4LWIzZjhkMGE1ZjY0MSIsImMiOjF9).
 
 ### Data Structure & Initial Checks
 XX Company’s database as seen below consists of a table with a total row of 9,800 records.
@@ -39,6 +39,7 @@ Diving deeper into what the customers are actually buying, the data reveals a cl
 
   <img width="1539" height="852" alt="image" src="https://github.com/user-attachments/assets/d900af25-dd5b-488a-b333-3fab1fc6e80d" />
 
+You can view the dashboard [here](https://app.powerbi.com/view?r=eyJrIjoiYThhOWIyOTgtOTMxNy00N2ZmLTgyZTktYjQ4NWU1MTczYzI0IiwidCI6IjU2ZTk4MTVhLThjZmQtNGRlNy1iZjI4LWIzZjhkMGE1ZjY0MSIsImMiOjF9).
 
 ### Recommendations
 To ensure XX Company continues its growth while fixing the efficiency gaps identified in 2018, the following actions are recommended:
