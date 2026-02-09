@@ -16,7 +16,7 @@ An interactive PowerBI dashboard can be [downloaded here](https://app.powerbi.co
 ### Data Structure & Initial Checks
 XX Company’s database as seen below consists of a table with a total row of 9,800 records.
 Prior to the beginning of the analysis, a variety checks were conducted for quality control and familiarization with the dataset such as changing the date columns type, adding helper columns, creating a date table, creating additional measures using DAX, and clean up using Power Query.
-Raw data can be found [here](url).
+Raw data can be found [here](https://github.com/heyaaashi/Sales-Performance-Analytics-Dashboard/blob/main/train.csv).
 
 <img width="1099" height="790" alt="image" src="https://github.com/user-attachments/assets/5b367659-6e50-4df8-a230-127ac549b2e3" />
 
